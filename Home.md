@@ -1,6 +1,7 @@
 Welcome to the eos-image-builder wiki!
 
 * Create 
+
 `
 sudo ./eos-image-builder --personality pt_olpc_timor --use-production-ostree eos6.0
 `
