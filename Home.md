@@ -5,8 +5,9 @@ Welcome to the eos-image-builder wiki!
 sudo ./eos-image-builder --personality pt_olpc_timor --use-production-ostree eos6.0
 `
 
-* 
-`sudo ./dev-eos-write-installer.sh -l -o /var/cache/eos-image-builder/tmp/out/eoscustom-eos6.0-amd64-amd64.240712-142538.pt_olpc_timor.img.gz /dev/sda`
+* Create the USB installer
+`sudo ./dev-eos-write-installer.sh -l -o /var/cache/eos-image-builder/tmp/out/eoscustom-eos6.0-amd64-amd64.240712-142538.pt_olpc_timor.img.gz /dev/sda
+`
 
 
 * Create the USB installer
